@@ -1,0 +1,16 @@
+[
+  {
+    "Data": "2026-03-28T00:00:00",
+    "Descricao": "salario",
+    "Valor": 50.25,
+    "Categoria": "salario",
+    "Tipo": 0
+  },
+  {
+    "Data": "2025-10-23T00:00:00",
+    "Descricao": "emprestimo ",
+    "Valor": 100.00,
+    "Categoria": "emprestimo",
+    "Tipo": 0
+  }
+]

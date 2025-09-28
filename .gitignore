@@ -1,0 +1,18 @@
+# Dependencies
+/packages/
+/bin/
+/obj/
+
+# User-specific files
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build results
+[Bb]uild/
+[Rr]elease/
+[Dd]ebug/
+
+# Visual Studio temp files
+.vs/
